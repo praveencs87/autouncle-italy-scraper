@@ -1,0 +1,35 @@
+{
+  "title": "AutoUncle Italy Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "List of AutoUncle Italy search URLs to scrape.",
+      "editor": "requestListSources",
+      "prefill": [
+        { "url": "https://www.autouncle.it/it/auto-usate/" }
+      ]
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Maximum number of items to extract.",
+      "default": 100,
+      "minimum": 1
+    },
+    "proxyConfig": {
+      "title": "Proxy Configuration",
+      "type": "object",
+      "description": "Select proxies to be used.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": true
+      }
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}
